@@ -113,7 +113,7 @@ a {
   font-weight: 600;
   color: var(--oscuro);
   letter-spacing: 0.5px;
-  transition: color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .menu a:hover {
@@ -220,7 +220,7 @@ a {
   font-size: 14px;
   font-weight: 700;
   border: 1px solid var(--azul);
-  transition: background-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .btn_azul:hover {
@@ -236,7 +236,7 @@ a {
   font-size: 14px;
   font-weight: 700;
   border: 1px solid rgba(255, 255, 255, 0.7);
-  transition: background-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .btn_borde:hover {
@@ -256,7 +256,7 @@ a {
   justify-content: center;
   align-items: center;
   font-size: 20px;
-  transition: background-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .callbacks_nav:hover {
@@ -297,7 +297,7 @@ a {
   font-size: 14px;
   font-weight: 600;
   white-space: nowrap;
-  transition: background-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .btn_borde_franja:hover {
@@ -425,7 +425,7 @@ a {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: filter 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .tarjeta_servicio:hover .foto_servicio img {
@@ -574,7 +574,7 @@ a {
   cursor: pointer;
   color: red;
   font-size: 26px;
-  transition: color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .cerrarmodal:hover {
@@ -664,7 +664,7 @@ a {
   display: flex;
   justify-content: center;
   align-items: center;
-  transition: left 0.4s ease;
+  transition: all 0.4s ease;
 }
 
 .tarjeta_proyecto:hover .capa_proyecto {
@@ -732,7 +732,7 @@ a {
   object-fit: cover;
   display: block;
   filter: grayscale(100%);
-  transition: transform 0.4s ease, filter 0.4s ease;
+  transition: all 0.4s ease;
 }
 
 .foto_equipo:hover img,
@@ -753,7 +753,7 @@ a {
   align-items: center;
   cursor: pointer;
   font-size: 15px;
-  transition: background-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .btn_equipo_acordeon:hover {
@@ -761,7 +761,7 @@ a {
 }
 
 .btn_equipo_acordeon i {
-  transition: transform 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .btn_equipo_acordeon.activo i {
@@ -784,7 +784,7 @@ a {
 .redes_equipo a {
   color: #b0b0b0;
   font-size: 14px;
-  transition: color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .redes_equipo a:hover {
@@ -961,7 +961,7 @@ a {
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .btn_enviar_cotizacion:hover {
@@ -1140,7 +1140,7 @@ a {
   object-fit: cover;
   display: block;
   cursor: pointer;
-  transition: transform 0.35s ease;
+  transition: all 0.35s ease;
 }
 
 .galeria figure:hover img {
@@ -1203,14 +1203,14 @@ a {
 }
 
 .form_boletin input {
-  flex: 1;
+  display: flex;
+  width: 100%;
   background-color: transparent;
   border: 1px solid rgba(255, 255, 255, 0.15);
   padding: 11px 14px;
   color: var(--blanco);
   font-family: var(--fuente_texto);
   font-size: 14px;
-  outline: none;
 }
 
 .form_boletin input::placeholder {
@@ -1226,7 +1226,7 @@ a {
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .form_boletin button:hover {
@@ -1270,7 +1270,7 @@ a {
   display: flex;
   align-items: center;
   gap: 8px;
-  transition: color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .pie_datos a:hover {
@@ -1306,7 +1306,7 @@ a {
 .pie_enlaces a {
   font-size: 13px;
   color: #b4c0ce;
-  transition: color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .pie_enlaces a:hover {
@@ -1329,7 +1329,7 @@ a {
 .pie_noticias a {
   font-size: 13px;
   color: var(--blanco);
-  transition: color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .pie_noticias a:hover {
@@ -1421,4 +1421,29 @@ a {
 .pie_redes a:hover {
   background-color: var(--azul);
   border-color: var(--azul);
+}
+
+/* Boton flotante para subir */
+.btn_subir {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 35;
+  width: 44px;
+  height: 44px;
+  background-color: var(--azul);
+  color: var(--blanco);
+  border: 1px solid var(--azul);
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.btn_subir:hover {
+  background-color: var(--blanco);
+  color: var(--azul);
 }
