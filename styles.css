@@ -1373,8 +1373,8 @@ a {
   font-weight: 700;
 }
 
-.pie_descuento small {
-  display: block;
+.pie_descuento .pie_descuento_texto {
+  font-family: var(--fuente_texto);
   margin-top: 6px;
   font-size: 13px;
   color: var(--azul);
