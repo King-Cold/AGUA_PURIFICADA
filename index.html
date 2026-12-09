@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agua Purificada - Water Mineral">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="responsiveslides.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+  <script src="funciones.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="movil.css">
+  <script>
+    $(function () {
+      $("#slider4").responsiveSlides({
+        auto: true,
+        pager: false,
+        nav: true,
+        speed: 500,
+        prevText: '<i class="fa-solid fa-angle-left"></i>',
+        nextText: '<i class="fa-solid fa-angle-right"></i>',
+        namespace: "callbacks"
+      });
+    });
+  </script>
+  <title>Water Mineral</title>
+</head>
+
+<body>
+  <section class="barra_superior" id="home">
+    <div class="barra_superior_contenido ancho wow animate__animated animate__fadeInDown">
+      <p><i class="fa-solid fa-house"></i> 241 Aqua Water, newyork 10012, USA</p>
+      <a href="mailto:info@example.com"><i class="fa-solid fa-envelope"></i> info@example.com</a>
+      <a href="tel:+44567890123"><i class="fa-solid fa-phone"></i> +44 567 890123</a>
+    </div>
+  </section>
+
+  <header class="encabezado">
+    <div class="barra_menu ancho">
+      <a href="#home" class="logo wow animate__animated animate__fadeInLeft">
+        <figure>
+          <img src="img/logo.png" alt="Water Mineral">
+        </figure>
+      </a>
+
+      <a href="#" class="icono_menu" id="btn_menu">
+        <i class="fa-solid fa-bars"></i>
+      </a>
+
+      <nav class="menu" id="caja_menu">
+        <ul class="wow animate__animated animate__fadeInRight">
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#services">SERVICES</a></li>
+          <li><a href="#projects">PROJECTS</a></li>
+          <li><a href="#team">TEAM</a></li>
+          <li><a href="#news">NEWS</a></li>
+          <li><a href="#contact">CONTACT US</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="callbacks_container wow animate__animated animate__fadeIn">
+      <ul class="rslides" id="slider4">
+        <li>
+          <img src="img/portada.jpg" alt="Agua purificada natural">
+          <div class="texto_portada">
+            <h2 class="wow animate__animated animate__fadeInDown">Natural Taste for a sustainable drinking water.</h2>
+            <div class="linea_slider"><span></span></div>
+            <p class="wow animate__animated animate__fadeInUp">Understand the importance of life.</p>
+            <div class="botones_slide wow animate__animated animate__fadeInUp">
+              <a href="#services" class="btn_azul">Our Services</a>
+              <a href="#contact" class="btn_borde">Request Quote</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <img src="img/portada2.jpg" alt="Agua cristalina purificada">
+          <div class="texto_portada">
+            <h2 class="wow animate__animated animate__fadeInDown">Pure Minerals for a healthier daily hydration.</h2>
+            <div class="linea_slider"><span></span></div>
+            <p class="wow animate__animated animate__fadeInUp">Experience crystal clear water filtered to perfection.
+            </p>
+            <div class="botones_slide wow animate__animated animate__fadeInUp">
+              <a href="#services" class="btn_azul">Our Services</a>
+              <a href="#contact" class="btn_borde">Request Quote</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <img src="img/portada3.jpg" alt="Hidratacion fresca y saludable">
+          <div class="texto_portada">
+            <h2 class="wow animate__animated animate__fadeInDown">Fresh Purity in every drop you share.</h2>
+            <div class="linea_slider"><span></span></div>
+            <p class="wow animate__animated animate__fadeInUp">Refresh your body naturally every single day.</p>
+            <div class="botones_slide wow animate__animated animate__fadeInUp">
+              <a href="#services" class="btn_azul">Our Services</a>
+              <a href="#contact" class="btn_borde">Request Quote</a>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <section class="franja_contacto ancho wow animate__animated animate__fadeInUp">
+      <p>Water Purified by Nature and Delivered with Love Call Us!</p>
+      <a href="#contact" class="btn_borde_franja">Contact Us Today</a>
+    </section>
+
+    <section class="nosotros ancho" id="about">
+      <div class="titulo_seccion wow animate__animated animate__fadeInUp">
+        <h2>Get Pure &amp; Healthy Drinking Water</h2>
+        <div class="linea_titulo"><span></span></div>
+      </div>
+
+      <div class="nosotros_contenido">
+        <div class="caja_nosotros">
+          <div class="circulo_azul"></div>
+          <figure class="foto_nosotros wow animate__animated animate__fadeInLeft">
+            <img src="img/nosotros.jpg" alt="Vaso de agua purificada">
+          </figure>
+        </div>
+
+        <div class="info_nosotros wow animate__animated animate__fadeInRight">
+          <h3>Water Purified by Nature and Delivered with Love.</h3>
+          <p>Market segments. The company has earned recognition for undertaking large, complex projects, fostering
+            innovation, embracing emerging technologies, and making a difference for their clients. Another name for
+            water
+            is life. We want to help you to improve your water quality. So that you and your family can drink pure,
+            healthy and safe water. We are trying our best to give you these services.</p>
+          <a href="#services" class="btn_azul wow animate__animated animate__pulse animate__delay-1s">Know More</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="servicios" id="services">
+      <div class="ancho">
+        <div class="titulo_seccion wow animate__animated animate__fadeInUp">
+          <h2>We Provide All Kinds of Residential<br>Commercial Water Solutions</h2>
+          <div class="linea_titulo"><span></span></div>
+        </div>
+
+        <div class="lista_servicios">
+          <article class="tarjeta_servicio wow animate__animated animate__fadeInUp">
+            <div class="caja_foto_servicio">
+              <figure class="foto_servicio">
+                <img src="img/servicio1.png" alt="Residential Waters">
+              </figure>
+              <div class="icono_servicio">
+                <i class="fa-solid fa-faucet-drip"></i>
+              </div>
+            </div>
+            <div class="info_servicio">
+              <h3>Residential Waters</h3>
+              <div class="linea_corta"></div>
+              <p>Another name for water is life. we want to help you to improve your water quality.So that you and your
+                family can drink pure, healthy and safe water. We are trying our best to give you these services</p>
+            </div>
+          </article>
+
+          <article class="tarjeta_servicio wow animate__animated animate__fadeInUp" data-wow-delay="0.15s">
+            <div class="caja_foto_servicio">
+              <figure class="foto_servicio">
+                <img src="img/servicio2.png" alt="Commercial Waters">
+              </figure>
+              <div class="icono_servicio">
+                <i class="fa-solid fa-faucet-drip"></i>
+              </div>
+            </div>
+            <div class="info_servicio">
+              <h3>Commercial Waters</h3>
+              <div class="linea_corta"></div>
+              <p>Another name for water is life. we want to help you to improve your water quality.So that you and your
+                family can drink pure, healthy and safe water. We are trying our best to give you these services</p>
+            </div>
+          </article>
+
+          <article class="tarjeta_servicio wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+            <div class="caja_foto_servicio">
+              <figure class="foto_servicio">
+                <img src="img/servicio3.png" alt="Filtration Plants">
+              </figure>
+              <div class="icono_servicio">
+                <i class="fa-solid fa-faucet-drip"></i>
+              </div>
+            </div>
+            <div class="info_servicio">
+              <h3>Filtration Plants</h3>
+              <div class="linea_corta"></div>
+              <p>Another name for water is life. we want to help you to improve your water quality.So that you and your
+                family can drink pure, healthy and safe water. We are trying our best to give you these services</p>
+            </div>
+          </article>
+
+          <article class="tarjeta_servicio wow animate__animated animate__fadeInUp">
+            <div class="caja_foto_servicio">
+              <figure class="foto_servicio">
+                <img src="img/servicio4.png" alt="Free Water Delivery">
+              </figure>
+              <div class="icono_servicio">
+                <i class="fa-solid fa-faucet-drip"></i>
+              </div>
+            </div>
+            <div class="info_servicio">
+              <h3>Free Water Delivery</h3>
+              <div class="linea_corta"></div>
+              <p>Another name for water is life. we want to help you to improve your water quality.So that you and your
+                family can drink pure, healthy and safe water. We are trying our best to give you these services</p>
+            </div>
+          </article>
+
+          <article class="tarjeta_servicio wow animate__animated animate__fadeInUp" data-wow-delay="0.15s">
+            <div class="caja_foto_servicio">
+              <figure class="foto_servicio">
+                <img src="img/servicio5.png" alt="Water Softening">
+              </figure>
+              <div class="icono_servicio">
+                <i class="fa-solid fa-faucet-drip"></i>
+              </div>
+            </div>
+            <div class="info_servicio">
+              <h3>Water Softening</h3>
+              <div class="linea_corta"></div>
+              <p>Another name for water is life. we want to help you to improve your water quality.So that you and your
+                family can drink pure, healthy and safe water. We are trying our best to give you these services</p>
+            </div>
+          </article>
+
+          <article class="tarjeta_servicio wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+            <div class="caja_foto_servicio">
+              <figure class="foto_servicio">
+                <img src="img/servicio6.png" alt="Coolers & Dispensers">
+              </figure>
+              <div class="icono_servicio">
+                <i class="fa-solid fa-faucet-drip"></i>
+              </div>
+            </div>
+            <div class="info_servicio">
+              <h3>Coolers &amp; Dispensers</h3>
+              <div class="linea_corta"></div>
+              <p>Another name for water is life. we want to help you to improve your water quality.So that you and your
+                family can drink pure, healthy and safe water. We are trying our best to give you these services</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="lista_beneficios">
+          <article class="tarjeta_beneficio wow animate__animated animate__fadeInUp">
+            <figure class="foto_beneficio">
+              <img src="img/beneficio1.png" alt="5 Steps Filtration">
+            </figure>
+            <div class="info_beneficio">
+              <h4>5 Steps Filtration</h4>
+              <p>Our design professionals</p>
+              <a class="btn_leer_beneficio" id="btn_modal1"><i class="fa-solid fa-arrow-right"></i> Read
+                More</a>
+            </div>
+          </article>
+
+          <article class="tarjeta_beneficio wow animate__animated animate__fadeInUp" data-wow-delay="0.15s">
+            <figure class="foto_beneficio">
+              <img src="img/beneficio2.png" alt="Cholorine Free">
+            </figure>
+            <div class="info_beneficio">
+              <h4>Cholorine Free</h4>
+              <p>All this mistaken idea</p>
+              <a class="btn_leer_beneficio" id="btn_modal2"><i class="fa-solid fa-arrow-right"></i> Read
+                More</a>
+            </div>
+          </article>
+
+          <article class="tarjeta_beneficio wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+            <figure class="foto_beneficio">
+              <img src="img/beneficio3.png" alt="Quality Certified">
+            </figure>
+            <div class="info_beneficio">
+              <h4>Quality Certified</h4>
+              <p>Desires to obtain pain</p>
+              <a class="btn_leer_beneficio" id="btn_modal3"><i class="fa-solid fa-arrow-right"></i> Read
+                More</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="estadisticas">
+      <div class="lista_estadisticas ancho">
+        <div class="dato_estadistica wow animate__animated animate__fadeInUp">
+          <h3>70k</h3>
+          <p>BOTTLES DELIVERED.</p>
+        </div>
+
+        <div class="dato_estadistica wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+          <h3>1580</h3>
+          <p>OUTLETS IN COUNTRY.</p>
+        </div>
+
+        <div class="dato_estadistica wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+          <h3>12k</h3>
+          <p>SATISFIED CUSTOMERS.</p>
+        </div>
+
+        <div class="dato_estadistica wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+          <h3>5Steps</h3>
+          <p>FILTRATION PLANT.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="proyectos ancho" id="projects">
+      <div class="titulo_seccion wow animate__animated animate__fadeInUp">
+        <h2>Recent Projects</h2>
+        <div class="linea_titulo"><span></span></div>
+      </div>
+
+      <div class="lista_proyectos">
+        <article class="tarjeta_proyecto wow animate__animated animate__fadeInUp">
+          <div class="caja_foto_proyecto">
+            <figure class="foto_proyecto">
+              <img src="img/proyecto1.png" alt="Mineral Water 1">
+            </figure>
+            <div class="capa_proyecto">
+              <a href="#" class="icono_enlace"><i class="fa-solid fa-link"></i></a>
+            </div>
+          </div>
+          <div class="info_proyecto">
+            <h3>Mineral Water</h3>
+            <p>Aqua Water</p>
+          </div>
+        </article>
+
+        <article class="tarjeta_proyecto wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+          <div class="caja_foto_proyecto">
+            <figure class="foto_proyecto">
+              <img src="img/proyecto2.png" alt="Mineral Water 2">
+            </figure>
+            <div class="capa_proyecto">
+              <a href="#" class="icono_enlace"><i class="fa-solid fa-link"></i></a>
+            </div>
+          </div>
+          <div class="info_proyecto">
+            <h3>Mineral Water</h3>
+            <p>Aqua Water</p>
+          </div>
+        </article>
+
+        <article class="tarjeta_proyecto wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+          <div class="caja_foto_proyecto">
+            <figure class="foto_proyecto">
+              <img src="img/proyecto3.png" alt="Mineral Water 3">
+            </figure>
+            <div class="capa_proyecto">
+              <a href="#" class="icono_enlace"><i class="fa-solid fa-link"></i></a>
+            </div>
+          </div>
+          <div class="info_proyecto">
+            <h3>Mineral Water</h3>
+            <p>Aqua Water</p>
+          </div>
+        </article>
+
+        <article class="tarjeta_proyecto wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+          <div class="caja_foto_proyecto">
+            <figure class="foto_proyecto">
+              <img src="img/proyecto4.png" alt="Mineral Water 4">
+            </figure>
+            <div class="capa_proyecto">
+              <a href="#" class="icono_enlace"><i class="fa-solid fa-link"></i></a>
+            </div>
+          </div>
+          <div class="info_proyecto">
+            <h3>Mineral Water</h3>
+            <p>Aqua Water</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="equipo" id="team">
+      <div class="ancho">
+        <div class="titulo_seccion wow animate__animated animate__fadeInUp">
+          <h2>Meet Our Team</h2>
+          <div class="linea_titulo"><span></span></div>
+        </div>
+
+        <div class="lista_equipo">
+          <article class="tarjeta_equipo wow animate__animated animate__fadeInUp">
+            <figure class="foto_equipo">
+              <img src="img/equipo2.png" alt="Chaz Cuthbert">
+            </figure>
+            <div class="btn_equipo_acordeon">
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="info_equipo">
+              <div class="redes_equipo">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+              </div>
+              <h3>Chaz Cuthbert</h3>
+              <p class="puesto_equipo">Manager</p>
+              <p class="desc_equipo">Great explorer of the truth seds builder human happiness.</p>
+              <p class="correo_equipo"><i class="fa-regular fa-envelope"></i> info@example.com</p>
+            </div>
+          </article>
+
+          <article class="tarjeta_equipo wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+            <figure class="foto_equipo">
+              <img src="img/equipo1.png" alt="Eliot Hananiah">
+            </figure>
+            <div class="btn_equipo_acordeon">
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="info_equipo">
+              <div class="redes_equipo">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+              </div>
+              <h3>Eliot Hananiah</h3>
+              <p class="puesto_equipo">President</p>
+              <p class="desc_equipo">Undertakes laborious physically allexcept to obtain.</p>
+              <p class="correo_equipo"><i class="fa-regular fa-envelope"></i> info@example.com</p>
+            </div>
+          </article>
+
+          <article class="tarjeta_equipo wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+            <figure class="foto_equipo">
+              <img src="img/equipo3.png" alt="Eliot Hananiah">
+            </figure>
+            <div class="btn_equipo_acordeon">
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="info_equipo">
+              <div class="redes_equipo">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+              </div>
+              <h3>Eliot Hananiah</h3>
+              <p class="puesto_equipo">President</p>
+              <p class="desc_equipo">Denouncing pleasure &amp; praising pain was born expound.</p>
+              <p class="correo_equipo"><i class="fa-regular fa-envelope"></i> info@example.com</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="banner_mensaje">
+      <div class="ancho contenido_banner_video">
+        <div class="caja_mensaje wow animate__animated animate__fadeInUp">
+          <p>We now deliver different types of bottled water.To Drink the best water please come to us and give us order
+            and take safe and sound water for you.</p>
+        </div>
+
+        <article class="caja_video wow animate__animated animate__fadeInUp">
+          <div id="contenedoryoutube">
+            <iframe src="https://www.youtube.com/embed/CKmIRhnVuks?si=X2_cPw1abBDRh3k0" title="YouTube video player"
+              frameborder="0" allowfullscreen></iframe>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cotizacion" id="contact">
+      <div class="ancho">
+        <div class="titulo_cotizacion wow animate__animated animate__fadeInUp">
+          <h2>Request a Free Quote</h2>
+          <div class="linea_cotizacion"></div>
+        </div>
+
+        <div class="caja_cotizacion">
+          <div class="contenido_cotizacion">
+            <form action="#" id="formulario" class="formulario_cotizacion wow animate__animated animate__fadeInLeft">
+              <div class="campos_cotizacion">
+                <div class="campos_izq">
+                  <input type="text" id="nombre" placeholder="Name*" required>
+                  <input type="email" id="correo" placeholder="Email *" required>
+                  <select id="servicio" required>
+                    <option value="">Select Service</option>
+                    <option value="Residential Waters">Residential Waters</option>
+                    <option value="Commercial Waters">Commercial Waters</option>
+                    <option value="Filtration Plants">Filtration Plants</option>
+                    <option value="Free Water Delivery">Free Water Delivery</option>
+                    <option value="Water Softening">Water Softening</option>
+                    <option value="Coolers & Dispensers">Coolers &amp; Dispensers</option>
+                  </select>
+                </div>
+
+                <textarea id="mensaje" placeholder="Message*" required></textarea>
+
+                <button type="button" id="btn_enviar" class="btn_enviar_cotizacion">Submit Now</button>
+              </div>
+            </form>
+
+            <div class="detalles_contacto wow animate__animated animate__fadeInRight">
+              <h3>Contact Details</h3>
+              <div class="dato_detalle">
+                <i class="fa-solid fa-location-dot"></i>
+                <p><strong>Address:</strong> 121, Park Drive, Varick Str, New York, NY 10012, USA</p>
+              </div>
+              <div class="dato_detalle">
+                <i class="fa-solid fa-phone"></i>
+                <p><strong>Phone:</strong> (123) 0200 12345 &amp; 1800-45-678-9012</p>
+              </div>
+              <div class="dato_detalle">
+                <i class="fa-regular fa-envelope"></i>
+                <p><strong>Email:</strong> info@example.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="clientes ancho" id="clientes">
+      <div id="carousel" class="wow animate__animated animate__fadeInUp">
+        <div class="contenedor_flechas">
+          <a id="back-button" class="arrow back">
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+
+          <a id="forward-button" class="arrow forward">
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div id="slide-container">
+          <article class="slide" data-slideIndex="0">
+            <img src="img/cliente1.png" alt="Cliente 1">
+          </article>
+
+          <article class="slide" data-slideIndex="1">
+            <img src="img/cliente2.png" alt="Cliente 2">
+          </article>
+
+          <article class="slide" data-slideIndex="2">
+            <img src="img/cliente3.png" alt="Cliente 3">
+          </article>
+
+          <article class="slide" data-slideIndex="3">
+            <img src="img/cliente4.png" alt="Cliente 4">
+          </article>
+
+          <article class="slide" data-slideIndex="4">
+            <img src="img/logo.png" alt="Cliente 5">
+          </article>
+        </div>
+
+        <div class="slide-indicators">
+          <div class="slide-indicator active"></div>
+          <div class="slide-indicator"></div>
+          <div class="slide-indicator"></div>
+          <div class="slide-indicator"></div>
+          <div class="slide-indicator"></div>
+        </div>
+      </div>
+    </section>
+    <section class="trabajos ancho" id="trabajos">
+      <div class="titulo_seccion wow animate__animated animate__fadeInUp">
+        <h2>Our Gallery</h2>
+        <div class="linea_titulo"><span></span></div>
+      </div>
+
+      <div class="galeria" id="galeria">
+        <figure class="foto1 wow animate__animated animate__zoomIn">
+          <a data-fancybox="gallery" data-src="img/image1.png" data-caption="Reverse Osmosis Purification Plant">
+            <img src="img/image1.png" alt="Planta purificadora de agua con ósmosis inversa">
+          </a>
+        </figure>
+        <figure class="foto2 wow animate__animated animate__zoomIn" data-wow-delay="0.1s">
+          <a data-fancybox="gallery" data-src="img/image2.png" data-caption="Bottles Ready for Delivery">
+            <img src="img/image2.png" alt="Garrafones listos para entrega a domicilio">
+          </a>
+        </figure>
+        <figure class="foto3 wow animate__animated animate__zoomIn" data-wow-delay="0.2s">
+          <a data-fancybox="gallery" data-src="img/image3.png" data-caption="Water Purification Branch">
+            <img src="img/image3.png" alt="Sucursal de purificadora de agua">
+          </a>
+        </figure>
+        <figure class="foto4 wow animate__animated animate__zoomIn">
+          <a data-fancybox="gallery" data-src="img/image4.png" data-caption="Home Delivery Service">
+            <img src="img/image4.png" alt="Servicio de reparto a domicilio de agua purificada">
+          </a>
+        </figure>
+        <figure class="foto5 wow animate__animated animate__zoomIn" data-wow-delay="0.1s">
+          <a data-fancybox="gallery" data-src="img/image5.png" data-caption="Washing and Disinfection Process">
+            <img src="img/image5.png" alt="Proceso de lavado y desinfección de garrafones">
+          </a>
+        </figure>
+        <figure class="foto6 wow animate__animated animate__zoomIn" data-wow-delay="0.2s">
+          <a data-fancybox="gallery" data-src="img/image6.png" data-caption="Pure Water for the Whole Family">
+            <img src="img/image6.png" alt="Familia disfrutando agua purificada en casa">
+          </a>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie_pagina">
+    <div class="pie_superior ancho wow animate__animated animate__fadeInUp">
+      <div class="pie_emergencia">
+        <i class="fa-solid fa-phone-volume"></i>
+        <div>
+          <span>Emergency Work?</span>
+          <a href="tel:+4456789012">+44 567 89012</a>
+        </div>
+      </div>
+
+      <div class="pie_boletin">
+        <p>Newsletter Subscribe</p>
+        <form action="#" method="post" class="form_boletin">
+          <input type="email" placeholder="Email Address ..." required>
+          <button type="submit">Subscribe Us</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="pie_contenido ancho">
+      <article class="pie_col wow animate__animated animate__fadeInUp">
+        <figure class="pie_logo">
+          <img src="img/logo.png" alt="Water Mineral">
+        </figure>
+        <p class="pie_texto">Another name for water is life, we want to help you to improve your water quality. So that
+          you and your family can drink pure, healthy and safe water. We are trying our best to give you these services.
+        </p>
+        <div class="pie_datos">
+          <p>121 Park Drive, Varick Str, NY, 10002</p>
+          <a href="tel:+32456789012"><i class="fa-solid fa-phone"></i> Phone: +32 456 789012</a>
+          <a href="mailto:info@example.com"><i class="fa-regular fa-envelope"></i> Email: info@example.com</a>
+        </div>
+      </article>
+
+      <article class="pie_col wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+        <h3>Usefull links</h3>
+        <div class="pie_linea"></div>
+        <ul class="pie_enlaces">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#contact">Request Quote</a></li>
+          <li><a href="#projects">Our Projects</a></li>
+          <li><a href="#trabajos">Client Reviews</a></li>
+          <li><a href="#news">Latest News</a></li>
+          <li><a href="#home">Private Policy</a></li>
+        </ul>
+      </article>
+
+      <article class="pie_col wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+        <h3>Latest News</h3>
+        <div class="pie_linea"></div>
+        <div class="pie_noticias">
+          <article>
+            <span>14 August, 2017</span>
+            <a href="#news">Planning large family gathering</a>
+          </article>
+          <article>
+            <span>24 April, 2017</span>
+            <a href="#news">Tankless water heating: Gas</a>
+          </article>
+          <article>
+            <span>05 February, 2017</span>
+            <a href="#news">Best residential Water award</a>
+          </article>
+        </div>
+      </article>
+
+      <article class="pie_col wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+        <h3>Working Hours</h3>
+        <div class="pie_linea"></div>
+        <ul class="pie_horarios">
+          <li><span>Mon to Friday</span><span>: 09 am - 06 pm</span></li>
+          <li><span>Satday</span><span>: 10 am - 04 pm</span></li>
+          <li><span>Sunday</span><span class="cerrado">: Closed</span></li>
+        </ul>
+
+        <div class="pie_descuento">
+          <p>Get <span>25%</span> Pure<br>Discount</p>
+          <small>On Water Service</small>
+        </div>
+      </article>
+    </div>
+
+    <div class="pie_inferior">
+      <div class="pie_inferior_contenido ancho wow animate__animated animate__fadeIn">
+        <p>Copyright &copy; 2026 <span>Aqua Water</span>, All Right Reserved</p>
+        <div class="pie_redes">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="Skype"><i class="fa-brands fa-skype"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <section id="modal1" class="fondomodal">
+    <div class="contenidomodal">
+      <div class="alineacion_cerrar">
+        <i class="cerrarmodal fas fa-times-circle"></i>
+      </div>
+      <div class="info_modal">
+        <h3>Filtración en 5 Etapas</h3>
+        <div class="linea_corta"></div>
+        <p>Nuestro sistema pasa el agua por cinco etapas de purificación: filtro de sedimentos, carbón activado, ósmosis
+          inversa, pulido mineral y desinfección con luz ultravioleta.</p>
+        <p>De esta forma garantizamos un agua totalmente limpia, ligera y segura para el consumo diario de tu familia o
+          negocio.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="modal2" class="fondomodal">
+    <div class="contenidomodal">
+      <div class="alineacion_cerrar">
+        <i class="cerrarmodal fas fa-times-circle"></i>
+      </div>
+      <div class="info_modal">
+        <h3>Agua 100% Libre de Cloro</h3>
+        <div class="linea_corta"></div>
+        <p>Eliminamos por completo el cloro residual, olores y sabores químicos sin perder los minerales naturales que
+          el cuerpo necesita para una buena hidratación.</p>
+        <p>Ideal para beber directamente, preparar alimentos y cuidar la salud de niños y adultos todos los días.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="modal3" class="fondomodal">
+    <div class="contenidomodal">
+      <div class="alineacion_cerrar">
+        <i class="cerrarmodal fas fa-times-circle"></i>
+      </div>
+      <div class="info_modal">
+        <h3>Calidad Certificada</h3>
+        <div class="linea_corta"></div>
+        <p>Cada lote de producción es analizado diariamente en laboratorio bajo estrictos estándares de higiene y
+          control sanitario.</p>
+        <p>Cumplimos con las normas de pureza vigentes para que cada garrafón y botella llegue sellado y en óptimas
+          condiciones hasta tu puerta.</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    $("#btn_menu").click(function () {
+      $("#caja_menu").slideToggle();
+    });
+
+    $(".btn_equipo_acordeon").click(function () {
+      var t = $(this);
+      var tp = t.next();
+      tp.slideToggle();
+    });
+  </script>
+  <script>
+
+    $("#btn_modal1").click(function () {
+      $("#modal1").addClass("mostrar");
+    })
+
+    $("#btn_modal2").click(function () {
+      $("#modal2").addClass("mostrar");
+    })
+
+    $("#btn_modal3").click(function () {
+      $("#modal3").addClass("mostrar");
+    })
+
+    $(".cerrarmodal").click(function () {
+      $(".fondomodal").removeClass("mostrar");
+    })
+
+  </script>
+  <script src="carrousel.js"></script>
+  <script>
+    $('#btn_enviar').click(
+      function () {
+        if ($('#nombre').val().trim() == "") {
+          alert("No puede estar vacio tu Nombre");
+          $('#nombre').focus();
+          return 0;
+        } else if ($("#correo").val().trim() == "") {
+          alert("Tu email no puede estar vacio");
+          $("#correo").focus();
+          return 0;
+        } else if (!$("#correo")[0].checkValidity()) {
+          alert("Escribe un email valido");
+          $("#correo").focus();
+          return 0;
+        } else if ($("#servicio").val().trim() == "") {
+          alert("Elige un Servicio");
+          $("#servicio").focus();
+          return 0;
+        } else if ($("#mensaje").val().trim() == "") {
+          alert("No puede estar vacio tu Mensaje");
+          $("#mensaje").focus();
+          return 0;
+        }
+
+        document.getElementById("formulario").submit();
+      }
+    )
+  </script>
+  <script>
+    Fancybox.bind('[data-fancybox="gallery"]', {});
+  </script>
+</body>
+
+</html>
